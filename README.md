@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Enikő 👋
 
-<!--
-**enikobuilds/enikobuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Architect turned AI workflow designer and software builder.
 
-Here are some ideas to get you started:
+I'm combining 10+ years of experience in architecture and construction with AI and software to build tools that eliminate repetitive work and improve how businesses operate.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚧 Currently building
+Stone-to-Code — workflow optimization for architecture, design & construction
+AI automations and internal tools
+Learning full-stack development while building real projects
+🛠️ Tech
+
+Python • JavaScript • React • Next.js • Supabase • n8n • Make • OpenAI • Claude • Git • GitHub
+
+📫 Contact
+
+🌐 https://stone-to-code.com
+✉️ hello@stone-to-code.com
