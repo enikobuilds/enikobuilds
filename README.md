@@ -2,7 +2,7 @@
 
 Architect turned AI workflow designer and software builder.
 
-I'm combining 10+ years of experience in architecture and construction with AI and software to build tools that eliminate repetitive work and improve how businesses operate.
+I'm combining 8+ years of experience in architecture and construction with AI and software to build tools that eliminate repetitive work and improve how businesses operate.
 
 🚧 Currently building
 Stone-to-Code — workflow optimization for architecture, design & construction
